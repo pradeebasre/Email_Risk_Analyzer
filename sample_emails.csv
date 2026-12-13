@@ -1,0 +1,12 @@
+
+id,subject,body,attachment
+1,Meeting Reminder,Our team meeting is scheduled for tomorrow at 10 AM.,no
+2,Assignment Update,Your assignment submission was successful. Thank you.,no
+3,College Event,Join us for the annual college cultural event.,no
+4,Project Discussion,Please review the project document before Friday.,no
+5,Class Schedule,Your next class starts at 9 AM tomorrow.,no
+6,Urgent Account Alert,Your account is suspended immediately. Verify your password now.,no
+7,Bank Security Warning,Your bank account needs urgent verification. Send your OTP immediately.,no
+8,Prize Winner,You won a prize. Click here immediately and provide your password: http://bit.ly/fakeprize123,no
+9,Account Verification,Your account is suspended. Verify your bank details at http://192.0.2.10/login,no
+10,Important Security Alert,Immediate action required. Confirm your password and OTP now.,yes
